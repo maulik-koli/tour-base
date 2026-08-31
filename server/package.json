@@ -7,9 +7,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "tsx watch --clear-screen=false src/server.ts",
-    "build": "tsc && tsc-alias",
-    "start": "node dist/server.js"
+    "dev": "node init && tsx watch --clear-screen=false src/server.ts",
+    "build": "node init && tsc && tsc-alias",
+    "start": "node init && node dist/server.js"
   },
   "keywords": [],
   "author": "",
